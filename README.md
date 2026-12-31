@@ -17,12 +17,12 @@
 
 ### 📊 Stats
 <p align="center">
-  <img height="140" src="https://github-readme-stats.vercel.app/api?username=TheoAR201&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheoAR201&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api?username=TheoAR201&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=1800" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TheoAR201&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&cache_seconds=1800" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TheoAR201&theme=tokyonight&hide_border=true&background=1D1F28" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=TheoAR201&theme=tokyonight&hide_border=true&background=1D1F28&cache_seconds=1800" />
 </p>
 
 ---
