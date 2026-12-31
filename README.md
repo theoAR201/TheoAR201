@@ -27,7 +27,7 @@
 ```typescript
 const theo = {
   pronouns: "he/him",
-  location: "Manila, Philippines 🇵🇭",
+  location: "Russia 🇷🇺",
   currentFocus: "Building scalable web applications & developer tools",
   learning: ["Rust", "System Design", "WebAssembly"],
   funFact: "I name my variables after anime characters 🍥"
