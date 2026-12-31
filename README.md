@@ -6,12 +6,6 @@
   <a href="https://github.com/TheoAR201">
     <img src="https://img.shields.io/badge/GitHub-TheoAR201-181717?style=flat-square&logo=github" alt="GitHub" />
   </a>
-  <a href="https://twitter.com/TheoAR201">
-    <img src="https://img.shields.io/badge/Twitter-%40TheoAR201-1DA1F2?style=flat-square&logo=twitter" alt="Twitter" />
-  </a>
-  <a href="https://linkedin.com/in/theoar201">
-    <img src="https://img.shields.io/badge/LinkedIn-TheoAR201-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn" />
-  </a>
 </p>
 
 ---
